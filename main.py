@@ -1,6 +1,9 @@
 while True:
     try:
         age = int(input('Enter age: '))
+        if age < 0:
+            print('Please enter a valid age.')
+            continue
         break
     except ValueError:
         print('Invalid Data. Try again.')
@@ -15,7 +18,7 @@ while True:
         citizenship = False
         break
     else:
-        print('Please enter either \'y\' or \'n\'')
+        print('Please enter either \'y\' or \'n\'.')
 
 while True:
     disqualified_check = input('Disqualified (y/n): ').strip().lower()
@@ -27,7 +30,7 @@ while True:
         disqualified = False
         break
     else:
-        print('Please enter either \'y\' or \'n\'')
+        print('Please enter either \'y\' or \'n\'.')
 
 if age >= 18 and citizenship and not disqualified:
     print('PASS to vote')
